@@ -1,0 +1,39 @@
+### 1.5 (2013-08-12)
+  * added posibility to set groups on `Marker`s; only `Marker`s with the same group are clustered together ([Issue 10](http://code.google.com/p/android-maps-extensions/issues/detail?id=10))
+  * replaced `IconDataProvider` with `ClusterOptionsProvider`; `IconDataProvider` stays there for compatibility reasons, but you may want to switch to new API as it may be removed at some point
+
+### 1.4.1 (2013-08-08)
+  * updated to google-play-services library version 3.2.25
+  * added `GoogleMap.snapshot` and `GoogleMap.setOnMyLocationButtonClickListener` functions
+
+### 1.4 (2013-08-06)
+  * added `Marker.animatePosition` and `AnimationSettings` for smooth `Marker` movement
+  * added `LatLngBoundsUtils` and `LatLngUtils` classes with some useful calculation functions
+  * added missing `Marker.setIcon` and `Marker.setAnchor` functions
+  * fixed issues related to not showing info window ([Issue 14](http://code.google.com/p/android-maps-extensions/issues/detail?id=14) and [Issue 15](http://code.google.com/p/android-maps-extensions/issues/detail?id=15))
+  * fixed `IndexArrayOutOfBoundsException` when moving `Marker` around ([Issue 18](http://code.google.com/p/android-maps-extensions/issues/detail?id=18))
+  * fixed exception thrown always when trying to hide info window on cluster ([Issue 25](http://code.google.com/p/android-maps-extensions/issues/detail?id=25))
+  * fixed memory leak when using `Marker.remove()` ([Pull #5](https://github.com/mg6maciej/android-maps-extensions/pull/5))
+
+### 1.3.1 (2013-05-16)
+  * updated to google-play-services library version 3.1.36 (no API changes related to maps)
+  * updated to android-support-v4 release 13
+
+### 1.3 (2013-05-08)
+  * added `GoogleMap.getDisplayedMarkers()` which returns all markers that are clusters and markers that were not clustered ([Issue 7](http://code.google.com/p/android-maps-extensions/issues/detail?id=7))
+  * added `GoogleMap.getMinZoomLevelNotClustered(Marker)` to allow easy zoom in to show single marker ([Issue 8](http://code.google.com/p/android-maps-extensions/issues/detail?id=8))
+  * fixed info window disappearing ([Issue 9](http://code.google.com/p/android-maps-extensions/issues/detail?id=9))
+  * updated to google-play-services library version 3.0.27 (no API changes, minor fixes)
+
+### 1.2 (2013-03-30)
+  * added `ClusteringSettings.clusterSize(double)` to control cluster size
+  * added `GridClusteringStrategy.DEBUG_GRID` to see cluster grids
+  * mavenized project ([Issue 4](http://code.google.com/p/android-maps-extensions/issues/detail?id=4))
+
+### 1.1 (2013-03-24)
+  * added `ClusteringSettings.addMarkersDynamically(boolean)` to better handle too many markers ([Issue 1](http://code.google.com/p/android-maps-extensions/issues/detail?id=1))
+  * fixed `GoogleMap.clear()` ([Issue 2](http://code.google.com/p/android-maps-extensions/issues/detail?id=2) and [Issue 3](http://code.google.com/p/android-maps-extensions/issues/detail?id=3))
+  * updated demo to show differences in `Activity` launch time using all clustering strategies when showing tens of thousands of markers
+
+### 1.0 (2013-03-19)
+  * initial version using google-play-services library version 3.0.25

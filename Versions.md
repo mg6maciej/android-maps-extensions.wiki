@@ -1,3 +1,6 @@
+### 1.5.1 (2013-08-23)
+  * fixed `Marker`s not appearing when zooming in or out to different region ([Issue 29](http://code.google.com/p/android-maps-extensions/issues/detail?id=29))
+
 ### 1.5 (2013-08-12)
   * added posibility to set groups on `Marker`s; only `Marker`s with the same group are clustered together ([Issue 10](http://code.google.com/p/android-maps-extensions/issues/detail?id=10))
   * replaced `IconDataProvider` with `ClusterOptionsProvider`; `IconDataProvider` stays there for compatibility reasons, but you may want to switch to new API as it may be removed at some point

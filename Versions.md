@@ -1,3 +1,8 @@
+### 1.6.0 (2013-08-31)
+  * added posibility to split single cluster into `Marker`s ([Issue 16](http://code.google.com/p/android-maps-extensions/issues/detail?id=16))
+  * added default `ClusterOptionsProvider` used when not set in `ClusteringSettings` ([Issue 26](http://code.google.com/p/android-maps-extensions/issues/detail?id=26))
+  * fixed issues when animating `Marker`s and changing their properties
+
 ### 1.5.1 (2013-08-23)
   * fixed `Marker`s not appearing when zooming in or out to different region ([Issue 29](http://code.google.com/p/android-maps-extensions/issues/detail?id=29))
 

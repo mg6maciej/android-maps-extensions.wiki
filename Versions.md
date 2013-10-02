@@ -1,7 +1,14 @@
+### 1.7.0 (2013-10-02)
+  * added LatLngUtils.distanceBetween
+  * added extended options for all visual objects
+  * updated to google-play-services library version 3.2.65
+  * checking availability of Google Play services app ([Issue #8](https://github.com/mg6maciej/android-maps-extensions/issues/8))
+
 ### 1.6.0 (2013-08-31)
   * added posibility to split single cluster into `Marker`s ([Issue 16](http://code.google.com/p/android-maps-extensions/issues/detail?id=16))
   * added default `ClusterOptionsProvider` used when not set in `ClusteringSettings` ([Issue 26](http://code.google.com/p/android-maps-extensions/issues/detail?id=26))
   * fixed issues when animating `Marker`s and changing their properties
+  * added extended `MarkerOptions` with `data` and `clusterGroup` methods
 
 ### 1.5.1 (2013-08-23)
   * fixed `Marker`s not appearing when zooming in or out to different region ([Issue 29](http://code.google.com/p/android-maps-extensions/issues/detail?id=29))

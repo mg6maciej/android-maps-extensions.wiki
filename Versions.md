@@ -1,3 +1,11 @@
+### 2.0.0 (2013-12-17)
+  * uploaded library to Maven Central ([Issue #1](https://github.com/mg6maciej/android-maps-extensions/issues/1))
+  * removed all deprecated functions and changed library package to `com.androidmapsextensions` (breaks compatibility)
+  * updated to google-play-services library version 4.0.30 ([Issue 35](http://code.google.com/p/android-maps-extensions/issues/detail?id=35))
+  * added `com.androidmapsextensions.MapFragment` ([Issue 37](http://code.google.com/p/android-maps-extensions/issues/detail?id=37))
+  * restructured project ([Issue 38](http://code.google.com/p/android-maps-extensions/issues/detail?id=38))
+  * keeping compatibility with google-play-services 3.2.65 (last version that supports API 8) when using gradle or maven
+
 ### 1.7.0 (2013-10-02)
   * added LatLngUtils.distanceBetween
   * added extended options for all visual objects

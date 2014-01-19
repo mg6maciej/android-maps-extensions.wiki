@@ -1,5 +1,5 @@
 ### 2.1.0 (2014-01-19)
-  * updated google-play-services_lib t o 4.1.32
+  * updated google-play-services_lib to version 4.1.32
 
 ### 2.0.0 (2013-12-17)
   * uploaded library to Maven Central ([Issue #1](https://github.com/mg6maciej/android-maps-extensions/issues/1))

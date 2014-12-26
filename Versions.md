@@ -1,3 +1,7 @@
+### 2.2.0 (2014-12-26)
+  * added `GoogleMap.getExtendedMapAsync`
+  * updated play services to version 6.5.87
+
 ### 2.1.0 (2014-01-19)
   * updated google-play-services_lib to version 4.1.32
 

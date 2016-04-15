@@ -1,3 +1,6 @@
+### 2.2.1 (2015-08-30)
+  * possiblity to change cluster icon via `Marker.setIcon`; this might be useful when e.g. changing color on cluster click, imitating selection
+
 ### 2.2.0 (2014-12-26)
   * added `GoogleMap.getExtendedMapAsync`
   * updated play services to version 6.5.87

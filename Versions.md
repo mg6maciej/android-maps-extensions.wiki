@@ -1,8 +1,12 @@
+### 2.3.0 (2016-09-29)
+  * updated play services dependency to 9.6.1: a critical issue caused by removal of `MapFragment::getMap` from Google Maps Android API v2 is fixed and all new features added recently are also available when using AME (let me know if something is missing)
+  * keeping compatibility with Google Maps Android API 3.2.65+, you may still use `getExtendedMap` with versions older than 9.2.
+
 ### 2.2.1 (2015-08-30)
-  * possiblity to change cluster icon via `Marker.setIcon`; this might be useful when e.g. changing color on cluster click, imitating selection
+  * possibility to change cluster icon via `Marker.setIcon`; this might be useful when e.g. changing color on cluster click, imitating selection
 
 ### 2.2.0 (2014-12-26)
-  * added `GoogleMap.getExtendedMapAsync`
+  * added `MapFragment::getExtendedMapAsync` and friends
   * updated play services to version 6.5.87
 
 ### 2.1.0 (2014-01-19)

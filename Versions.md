@@ -1,3 +1,6 @@
+### 2.3.1 (2017-01-25)
+  * fixed issue causing info window not being shown after calling `Marker::showInfoWindow` when marker is in a cluster that shows markers separately due to `ClusteringSettings::minMarkersCount` being set to value bigger than 2. ([Issue #45](https://github.com/mg6maciej/android-maps-extensions/issues/45))
+
 ### 2.3.0 (2016-09-29)
   * updated play services dependency to 9.6.1: a critical issue caused by removal of `MapFragment::getMap` from Google Maps Android API v2 is fixed and all new features added recently are also available when using AME (let me know if something is missing)
   * keeping compatibility with Google Maps Android API 3.2.65+, you may still use `getExtendedMap` with versions older than 9.2.

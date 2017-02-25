@@ -1,3 +1,6 @@
+### 2.4.0 (2017-02-25)
+  * updated play services dependency to 10.2.0: methods to style circles, polygons and polylines; note: when using Google Play Services 10.x, your minSdkVersion must be 14 (you may still use AME 2.4+ with earlier version of play services and lower minSdkVersion)
+
 ### 2.3.1 (2017-01-25)
   * fixed issue causing info window not being shown after calling `Marker::showInfoWindow` when marker is in a cluster that shows markers separately due to `ClusteringSettings::minMarkersCount` being set to value bigger than 2. ([Issue #45](https://github.com/mg6maciej/android-maps-extensions/issues/45))
 
